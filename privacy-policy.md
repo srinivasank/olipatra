@@ -5,7 +5,7 @@ permalink: /privacy-policy/
 
 # Olipatra Privacy Policy
 
-*Last updated: 13 December 2026*
+*Last updated: 14 December 2026*
 
 Olipatra is an e-book reader for Android and iOS. This policy explains what happens to your information when you use it.
 
@@ -56,4 +56,4 @@ Olipatra isn't directed at children under 13, and doesn't knowingly collect any 
 If this policy changes, the new version will be posted here with a new date.
 
 ## Contact
-Questions about this policy: open an issue at [github.com/srinivasank/olipatra/issues](https://github.com/srinivasank/olipatra/issues).
+Questions about this policy: email [mail@srinivasank.net](mailto:mail@srinivasank.net), or open an issue at [github.com/srinivasank/olipatra/issues](https://github.com/srinivasank/olipatra/issues).
